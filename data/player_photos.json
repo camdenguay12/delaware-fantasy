@@ -2679,6 +2679,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248789.png",
     "id": "4248789"
   },
+  "danjackson": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575115.png",
+    "id": "4575115"
+  },
   "danmoorejr": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240920.png",
     "id": "4240920"
@@ -11402,6 +11406,10 @@
   "woodymarks": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429059.png",
     "id": 4429059
+  },
+  "wyattbowles": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4374196.png",
+    "id": "4374196"
   },
   "wyattmilum": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431463.png",
