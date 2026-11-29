@@ -1611,6 +1611,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4900789.png",
     "id": "4900789"
   },
+  "cameronross": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569001.png",
+    "id": "4569001"
+  },
   "cameronsample": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243923.png",
     "id": "4243923"
@@ -2978,6 +2982,10 @@
   "deangelomalone": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243457.png",
     "id": "4243457"
+  },
+  "deanlowry": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2974348.png",
+    "id": "2974348"
   },
   "deanpatterson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875613.png",
