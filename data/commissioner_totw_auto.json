@@ -1,82 +1,82 @@
 [
   {
-    "week": 11,
+    "week": 12,
     "slot": "QB",
     "player": "Dak Prescott",
-    "points": 35.9,
+    "points": 25.54,
     "teamId": 5,
     "playerId": 2577417
   },
   {
-    "week": 11,
+    "week": 12,
     "slot": "RB",
-    "player": "Jonah Coleman",
-    "points": 34.9,
-    "teamId": 4,
-    "playerId": 4702555
-  },
-  {
-    "week": 11,
-    "slot": "RB",
-    "player": "Ashton Jeanty",
-    "points": 27.9,
-    "teamId": 6,
-    "playerId": 4890973
-  },
-  {
-    "week": 11,
-    "slot": "WR",
-    "player": "CeeDee Lamb",
-    "points": 30.2,
-    "teamId": 11,
-    "playerId": 4241389
-  },
-  {
-    "week": 11,
-    "slot": "WR",
-    "player": "George Pickens",
-    "points": 23.8,
-    "teamId": 15,
-    "playerId": 4426354
-  },
-  {
-    "week": 11,
-    "slot": "TE",
-    "player": "Travis Kelce",
-    "points": 25.4,
-    "teamId": 12,
-    "playerId": 15847
-  },
-  {
-    "week": 11,
-    "slot": "FLEX",
     "player": "Jahmyr Gibbs",
-    "points": 27.8,
+    "points": 48.2,
     "teamId": 4,
     "playerId": 4429795
   },
   {
-    "week": 11,
-    "slot": "FLEX",
-    "player": "Chuba Hubbard",
-    "points": 26.0,
-    "teamId": 7,
-    "playerId": 4241416
-  },
-  {
-    "week": 11,
-    "slot": "D/ST",
-    "player": "Texans D/ST",
-    "points": 15.0,
+    "week": 12,
+    "slot": "RB",
+    "player": "Rhamondre Stevenson",
+    "points": 42.0,
     "teamId": 15,
-    "playerId": -16034
+    "playerId": 4569173
   },
   {
-    "week": 11,
-    "slot": "K",
-    "player": "Tyler Bass",
-    "points": 17.0,
+    "week": 12,
+    "slot": "WR",
+    "player": "DeVonta Smith",
+    "points": 43.0,
+    "teamId": 13,
+    "playerId": 4241478
+  },
+  {
+    "week": 12,
+    "slot": "WR",
+    "player": "Jaxon Smith-Njigba",
+    "points": 26.8,
+    "teamId": 10,
+    "playerId": 4430878
+  },
+  {
+    "week": 12,
+    "slot": "TE",
+    "player": "Trey McBride",
+    "points": 18.7,
     "teamId": 5,
-    "playerId": 3917232
+    "playerId": 4361307
+  },
+  {
+    "week": 12,
+    "slot": "FLEX",
+    "player": "Javonte Williams",
+    "points": 33.3,
+    "teamId": 2,
+    "playerId": 4361579
+  },
+  {
+    "week": 12,
+    "slot": "FLEX",
+    "player": "Jonathan Taylor",
+    "points": 32.9,
+    "teamId": 12,
+    "playerId": 4242335
+  },
+  {
+    "week": 12,
+    "slot": "D/ST",
+    "player": "Commanders D/ST",
+    "points": 20.0,
+    "teamId": 10,
+    "playerId": -16028
+  },
+  {
+    "week": 12,
+    "slot": "K",
+    "player": "Ka'imi Fairbairn",
+    "points": 17.0,
+    "teamId": 11,
+    "playerId": 2971573
   }
 ]

@@ -1,59 +1,59 @@
 {
-  "week": 11,
+  "week": 12,
   "leaders": [
     {
-      "position": "WR",
-      "name": "CeeDee Lamb",
-      "playerId": 4241389,
-      "teamId": 11,
-      "points": 30.2,
-      "lineupSlot": "WR",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241389.png"
+      "position": "RB",
+      "name": "Jahmyr Gibbs",
+      "playerId": 4429795,
+      "teamId": 4,
+      "points": 48.2,
+      "lineupSlot": "RB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png"
     },
     {
-      "position": "RB",
-      "name": "Jonah Coleman",
-      "playerId": 4702555,
-      "teamId": 4,
-      "points": 34.9,
+      "position": "K",
+      "name": "Ka'imi Fairbairn",
+      "playerId": 2971573,
+      "teamId": 11,
+      "points": 17.0,
+      "lineupSlot": "K",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png"
+    },
+    {
+      "position": "WR",
+      "name": "DeVonta Smith",
+      "playerId": 4241478,
+      "teamId": 13,
+      "points": 43.0,
       "lineupSlot": "FLEX",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png"
     },
     {
       "position": "TE",
-      "name": "Travis Kelce",
-      "playerId": 15847,
-      "teamId": 12,
-      "points": 25.4,
+      "name": "Trey McBride",
+      "playerId": 4361307,
+      "teamId": 5,
+      "points": 18.7,
       "lineupSlot": "TE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png"
+    },
+    {
+      "position": "D/ST",
+      "name": "Commanders D/ST",
+      "playerId": -16028,
+      "teamId": 10,
+      "points": 20.0,
+      "lineupSlot": "D/ST",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16028.png"
     },
     {
       "position": "QB",
       "name": "Dak Prescott",
       "playerId": 2577417,
       "teamId": 5,
-      "points": 35.9,
+      "points": 25.54,
       "lineupSlot": "QB",
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png"
-    },
-    {
-      "position": "K",
-      "name": "Tyler Bass",
-      "playerId": 3917232,
-      "teamId": 5,
-      "points": 17.0,
-      "lineupSlot": "K",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917232.png"
-    },
-    {
-      "position": "D/ST",
-      "name": "Texans D/ST",
-      "playerId": -16034,
-      "teamId": 15,
-      "points": 15.0,
-      "lineupSlot": "D/ST",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16034.png"
     }
   ],
   "note": "Only ESPN starting lineup slots are eligible; FLEX players compete in their natural position."
