@@ -18,10 +18,10 @@
   {
     "week": 12,
     "slot": "RB",
-    "player": "Rhamondre Stevenson",
-    "points": 42.0,
-    "teamId": 15,
-    "playerId": 4569173
+    "player": "Chuba Hubbard",
+    "points": 44.0,
+    "teamId": 7,
+    "playerId": 4241416
   },
   {
     "week": 12,
@@ -34,10 +34,10 @@
   {
     "week": 12,
     "slot": "WR",
-    "player": "Jaxon Smith-Njigba",
-    "points": 26.8,
-    "teamId": 10,
-    "playerId": 4430878
+    "player": "Jalen Coker",
+    "points": 28.2,
+    "teamId": 7,
+    "playerId": 4695883
   },
   {
     "week": 12,
@@ -50,18 +50,18 @@
   {
     "week": 12,
     "slot": "FLEX",
-    "player": "Javonte Williams",
-    "points": 33.3,
-    "teamId": 2,
-    "playerId": 4361579
+    "player": "Rhamondre Stevenson",
+    "points": 42.0,
+    "teamId": 15,
+    "playerId": 4569173
   },
   {
     "week": 12,
     "slot": "FLEX",
-    "player": "Jonathan Taylor",
-    "points": 32.9,
-    "teamId": 12,
-    "playerId": 4242335
+    "player": "Javonte Williams",
+    "points": 33.3,
+    "teamId": 2,
+    "playerId": 4361579
   },
   {
     "week": 12,
