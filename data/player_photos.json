@@ -2239,6 +2239,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3926229.png",
     "id": "3926229"
   },
+  "codyford": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3707061.png",
+    "id": "3707061"
+  },
   "codyhardy": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5086529.png",
     "id": "5086529"
@@ -3838,6 +3842,10 @@
   "elistowers": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431574.png",
     "id": 4431574
+  },
+  "elliottbrown": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240826.png",
+    "id": "4240826"
   },
   "elliottdavison": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688366.png",
@@ -5995,6 +6003,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
     "id": 4360698
   },
+  "joemiltoniii": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png",
+    "id": 4360698
+  },
   "joemixon": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116385.png",
     "id": 3116385
@@ -7003,6 +7015,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4712462.png",
     "id": "4712462"
   },
+  "keithtaylor": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243332.png",
+    "id": "4243332"
+  },
   "keitrelclark": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426923.png",
     "id": "4426923"
@@ -7326,6 +7342,10 @@
   "klavonchaisson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242205.png",
     "id": "4242205"
+  },
+  "kobeking": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4588300.png",
+    "id": "4588300"
   },
   "kobieturner": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250621.png",
