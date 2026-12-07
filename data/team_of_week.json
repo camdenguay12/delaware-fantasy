@@ -1,59 +1,59 @@
 {
-  "week": 12,
+  "week": 13,
   "leaders": [
     {
       "position": "RB",
-      "name": "Jahmyr Gibbs",
-      "playerId": 4429795,
-      "teamId": 4,
-      "points": 48.2,
+      "name": "Christian McCaffrey",
+      "playerId": 3117251,
+      "teamId": 14,
+      "points": 24.8,
       "lineupSlot": "RB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png"
-    },
-    {
-      "position": "K",
-      "name": "Ka'imi Fairbairn",
-      "playerId": 2971573,
-      "teamId": 11,
-      "points": 17.0,
-      "lineupSlot": "K",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2971573.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
     },
     {
       "position": "WR",
-      "name": "DeVonta Smith",
-      "playerId": 4241478,
-      "teamId": 13,
-      "points": 43.0,
-      "lineupSlot": "FLEX",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241478.png"
-    },
-    {
-      "position": "TE",
-      "name": "Trey McBride",
-      "playerId": 4361307,
-      "teamId": 5,
-      "points": 18.7,
-      "lineupSlot": "TE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361307.png"
-    },
-    {
-      "position": "D/ST",
-      "name": "Commanders D/ST",
-      "playerId": -16028,
-      "teamId": 10,
-      "points": 20.0,
-      "lineupSlot": "D/ST",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16028.png"
+      "name": "Justin Jefferson",
+      "playerId": 4262921,
+      "teamId": 15,
+      "points": 40.9,
+      "lineupSlot": "WR",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png"
     },
     {
       "position": "QB",
-      "name": "Dak Prescott",
-      "playerId": 2577417,
-      "teamId": 5,
-      "points": 25.54,
+      "name": "Brock Purdy",
+      "playerId": 4361741,
+      "teamId": 14,
+      "points": 29.32,
       "lineupSlot": "QB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png"
+    },
+    {
+      "position": "TE",
+      "name": "Isaiah Likely",
+      "playerId": 4361050,
+      "teamId": 7,
+      "points": 19.7,
+      "lineupSlot": "TE",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"
+    },
+    {
+      "position": "D/ST",
+      "name": "Buccaneers D/ST",
+      "playerId": -16027,
+      "teamId": 10,
+      "points": 11.0,
+      "lineupSlot": "D/ST",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16027.png"
+    },
+    {
+      "position": "K",
+      "name": "Cameron Dicker",
+      "playerId": 4362081,
+      "teamId": 15,
+      "points": 15.0,
+      "lineupSlot": "K",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362081.png"
     }
   ],
   "note": "Only ESPN starting lineup slots are eligible; FLEX players compete in their natural position."

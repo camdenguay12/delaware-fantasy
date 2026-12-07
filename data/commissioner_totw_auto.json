@@ -1,82 +1,82 @@
 [
   {
-    "week": 12,
+    "week": 13,
     "slot": "QB",
-    "player": "Dak Prescott",
-    "points": 25.54,
-    "teamId": 5,
-    "playerId": 2577417
+    "player": "Brock Purdy",
+    "points": 29.32,
+    "teamId": 14,
+    "playerId": 4361741
   },
   {
-    "week": 12,
+    "week": 13,
     "slot": "RB",
-    "player": "Jahmyr Gibbs",
-    "points": 48.2,
-    "teamId": 4,
-    "playerId": 4429795
+    "player": "Christian McCaffrey",
+    "points": 24.8,
+    "teamId": 14,
+    "playerId": 3117251
   },
   {
-    "week": 12,
+    "week": 13,
     "slot": "RB",
-    "player": "Chuba Hubbard",
-    "points": 44.0,
-    "teamId": 7,
-    "playerId": 4241416
-  },
-  {
-    "week": 12,
-    "slot": "WR",
-    "player": "DeVonta Smith",
-    "points": 43.0,
-    "teamId": 13,
-    "playerId": 4241478
-  },
-  {
-    "week": 12,
-    "slot": "WR",
-    "player": "Jalen Coker",
-    "points": 28.2,
-    "teamId": 7,
-    "playerId": 4695883
-  },
-  {
-    "week": 12,
-    "slot": "TE",
-    "player": "Trey McBride",
-    "points": 18.7,
-    "teamId": 5,
-    "playerId": 4361307
-  },
-  {
-    "week": 12,
-    "slot": "FLEX",
-    "player": "Rhamondre Stevenson",
-    "points": 42.0,
-    "teamId": 15,
-    "playerId": 4569173
-  },
-  {
-    "week": 12,
-    "slot": "FLEX",
-    "player": "Javonte Williams",
-    "points": 33.3,
+    "player": "Saquon Barkley",
+    "points": 23.8,
     "teamId": 2,
-    "playerId": 4361579
+    "playerId": 3929630
   },
   {
-    "week": 12,
-    "slot": "D/ST",
-    "player": "Commanders D/ST",
-    "points": 20.0,
-    "teamId": 10,
-    "playerId": -16028
+    "week": 13,
+    "slot": "WR",
+    "player": "Justin Jefferson",
+    "points": 40.9,
+    "teamId": 15,
+    "playerId": 4262921
   },
   {
-    "week": 12,
-    "slot": "K",
-    "player": "Ka'imi Fairbairn",
-    "points": 17.0,
+    "week": 13,
+    "slot": "WR",
+    "player": "Carnell Tate",
+    "points": 30.7,
+    "teamId": 14,
+    "playerId": 4871023
+  },
+  {
+    "week": 13,
+    "slot": "TE",
+    "player": "Isaiah Likely",
+    "points": 19.7,
+    "teamId": 7,
+    "playerId": 4361050
+  },
+  {
+    "week": 13,
+    "slot": "FLEX",
+    "player": "Rome Odunze",
+    "points": 29.9,
     "teamId": 11,
-    "playerId": 2971573
+    "playerId": 4431299
+  },
+  {
+    "week": 13,
+    "slot": "FLEX",
+    "player": "Ja'Marr Chase",
+    "points": 29.2,
+    "teamId": 5,
+    "playerId": 4362628
+  },
+  {
+    "week": 13,
+    "slot": "D/ST",
+    "player": "Buccaneers D/ST",
+    "points": 11.0,
+    "teamId": 10,
+    "playerId": -16027
+  },
+  {
+    "week": 13,
+    "slot": "K",
+    "player": "Cameron Dicker",
+    "points": 15.0,
+    "teamId": 15,
+    "playerId": 4362081
   }
 ]
