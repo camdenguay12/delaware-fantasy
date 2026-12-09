@@ -2007,6 +2007,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116165.png",
     "id": 3116165
   },
+  "chrishubbard": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16076.png",
+    "id": "16076"
+  },
   "chrisjohnson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869579.png",
     "id": "4869579"
@@ -7066,6 +7070,10 @@
   "kelvinbanksjr": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685260.png",
     "id": "4685260"
+  },
+  "kelvinbeachum": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15035.png",
+    "id": "15035"
   },
   "kelvingilliamjr": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431547.png",
