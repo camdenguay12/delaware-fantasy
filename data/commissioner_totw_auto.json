@@ -1,82 +1,82 @@
 [
   {
-    "week": 13,
+    "week": 14,
     "slot": "QB",
-    "player": "Brock Purdy",
-    "points": 29.32,
-    "teamId": 14,
-    "playerId": 4361741
-  },
-  {
-    "week": 13,
-    "slot": "RB",
-    "player": "Zach Charbonnet",
-    "points": 26.5,
-    "teamId": 13,
-    "playerId": 4426385
-  },
-  {
-    "week": 13,
-    "slot": "RB",
-    "player": "Christian McCaffrey",
-    "points": 24.8,
-    "teamId": 14,
-    "playerId": 3117251
-  },
-  {
-    "week": 13,
-    "slot": "WR",
-    "player": "Justin Jefferson",
-    "points": 40.9,
+    "player": "Josh Allen",
+    "points": 35.14,
     "teamId": 15,
-    "playerId": 4262921
+    "playerId": 3918298
   },
   {
-    "week": 13,
-    "slot": "WR",
-    "player": "Carnell Tate",
-    "points": 30.7,
-    "teamId": 14,
-    "playerId": 4871023
-  },
-  {
-    "week": 13,
-    "slot": "TE",
-    "player": "Isaiah Likely",
-    "points": 19.7,
+    "week": 14,
+    "slot": "RB",
+    "player": "Chuba Hubbard",
+    "points": 39.5,
     "teamId": 7,
-    "playerId": 4361050
+    "playerId": 4241416
   },
   {
-    "week": 13,
-    "slot": "FLEX",
-    "player": "Rome Odunze",
-    "points": 29.9,
-    "teamId": 11,
-    "playerId": 4431299
-  },
-  {
-    "week": 13,
-    "slot": "FLEX",
-    "player": "Ja'Marr Chase",
-    "points": 29.2,
-    "teamId": 5,
-    "playerId": 4362628
-  },
-  {
-    "week": 13,
-    "slot": "D/ST",
-    "player": "Buccaneers D/ST",
-    "points": 11.0,
-    "teamId": 10,
-    "playerId": -16027
-  },
-  {
-    "week": 13,
-    "slot": "K",
-    "player": "Cameron Dicker",
-    "points": 15.0,
+    "week": 14,
+    "slot": "RB",
+    "player": "James Cook III",
+    "points": 26.7,
     "teamId": 15,
-    "playerId": 4362081
+    "playerId": 4379399
+  },
+  {
+    "week": 14,
+    "slot": "WR",
+    "player": "Jaxon Smith-Njigba",
+    "points": 42.1,
+    "teamId": 10,
+    "playerId": 4430878
+  },
+  {
+    "week": 14,
+    "slot": "WR",
+    "player": "Jameson Williams",
+    "points": 31.5,
+    "teamId": 1,
+    "playerId": 4426388
+  },
+  {
+    "week": 14,
+    "slot": "TE",
+    "player": "Travis Kelce",
+    "points": 23.0,
+    "teamId": 12,
+    "playerId": 15847
+  },
+  {
+    "week": 14,
+    "slot": "FLEX",
+    "player": "Chris Olave",
+    "points": 27.6,
+    "teamId": 6,
+    "playerId": 4361370
+  },
+  {
+    "week": 14,
+    "slot": "FLEX",
+    "player": "Drake London",
+    "points": 26.6,
+    "teamId": 4,
+    "playerId": 4426502
+  },
+  {
+    "week": 14,
+    "slot": "D/ST",
+    "player": "Seahawks D/ST",
+    "points": 17.0,
+    "teamId": 15,
+    "playerId": -16026
+  },
+  {
+    "week": 14,
+    "slot": "K",
+    "player": "Jason Sanders",
+    "points": 18.0,
+    "teamId": 10,
+    "playerId": 3124679
   }
 ]

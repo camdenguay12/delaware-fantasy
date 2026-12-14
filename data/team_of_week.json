@@ -1,59 +1,59 @@
 {
-  "week": 13,
+  "week": 14,
   "leaders": [
     {
       "position": "RB",
-      "name": "Zach Charbonnet",
-      "playerId": 4426385,
-      "teamId": 13,
-      "points": 26.5,
-      "lineupSlot": "RB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png"
-    },
-    {
-      "position": "WR",
-      "name": "Justin Jefferson",
-      "playerId": 4262921,
-      "teamId": 15,
-      "points": 40.9,
-      "lineupSlot": "WR",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4262921.png"
-    },
-    {
-      "position": "QB",
-      "name": "Brock Purdy",
-      "playerId": 4361741,
-      "teamId": 14,
-      "points": 29.32,
-      "lineupSlot": "QB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png"
-    },
-    {
-      "position": "TE",
-      "name": "Isaiah Likely",
-      "playerId": 4361050,
+      "name": "Chuba Hubbard",
+      "playerId": 4241416,
       "teamId": 7,
-      "points": 19.7,
-      "lineupSlot": "TE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361050.png"
-    },
-    {
-      "position": "D/ST",
-      "name": "Buccaneers D/ST",
-      "playerId": -16027,
-      "teamId": 10,
-      "points": 11.0,
-      "lineupSlot": "D/ST",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16027.png"
+      "points": 39.5,
+      "lineupSlot": "RB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png"
     },
     {
       "position": "K",
-      "name": "Cameron Dicker",
-      "playerId": 4362081,
-      "teamId": 15,
-      "points": 15.0,
+      "name": "Jason Sanders",
+      "playerId": 3124679,
+      "teamId": 10,
+      "points": 18.0,
       "lineupSlot": "K",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362081.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124679.png"
+    },
+    {
+      "position": "WR",
+      "name": "Jaxon Smith-Njigba",
+      "playerId": 4430878,
+      "teamId": 10,
+      "points": 42.1,
+      "lineupSlot": "WR",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png"
+    },
+    {
+      "position": "TE",
+      "name": "Travis Kelce",
+      "playerId": 15847,
+      "teamId": 12,
+      "points": 23.0,
+      "lineupSlot": "TE",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
+    },
+    {
+      "position": "D/ST",
+      "name": "Seahawks D/ST",
+      "playerId": -16026,
+      "teamId": 15,
+      "points": 17.0,
+      "lineupSlot": "D/ST",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16026.png"
+    },
+    {
+      "position": "QB",
+      "name": "Josh Allen",
+      "playerId": 3918298,
+      "teamId": 15,
+      "points": 35.14,
+      "lineupSlot": "QB",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
     }
   ],
   "note": "Only ESPN starting lineup slots are eligible; FLEX players compete in their natural position."
