@@ -4501,7 +4501,7 @@
   },
   "haydenlarge": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150662.png",
-    "id": "5150662"
+    "id": 5150662
   },
   "haydenrucci": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428396.png",
@@ -10630,6 +10630,10 @@
   "tomkennedy": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126997.png",
     "id": 3126997
+  },
+  "tommyakingbesote": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683450.png",
+    "id": "4683450"
   },
   "tommydevito": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240391.png",
