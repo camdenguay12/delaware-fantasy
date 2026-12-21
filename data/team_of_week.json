@@ -1,59 +1,59 @@
 {
-  "week": 14,
+  "week": 15,
   "leaders": [
     {
       "position": "RB",
-      "name": "Chuba Hubbard",
-      "playerId": 4241416,
-      "teamId": 7,
-      "points": 39.5,
+      "name": "Christian McCaffrey",
+      "playerId": 3117251,
+      "teamId": 14,
+      "points": 28.2,
       "lineupSlot": "RB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png"
-    },
-    {
-      "position": "K",
-      "name": "Jason Sanders",
-      "playerId": 3124679,
-      "teamId": 10,
-      "points": 18.0,
-      "lineupSlot": "K",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124679.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3117251.png"
     },
     {
       "position": "WR",
-      "name": "Jaxon Smith-Njigba",
-      "playerId": 4430878,
-      "teamId": 10,
-      "points": 42.1,
+      "name": "Tetairoa McMillan",
+      "playerId": 4685472,
+      "teamId": 13,
+      "points": 34.1,
       "lineupSlot": "WR",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png"
     },
     {
       "position": "TE",
-      "name": "Travis Kelce",
-      "playerId": 15847,
-      "teamId": 12,
-      "points": 23.0,
+      "name": "Brock Bowers",
+      "playerId": 4432665,
+      "teamId": 4,
+      "points": 20.0,
       "lineupSlot": "TE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png"
-    },
-    {
-      "position": "D/ST",
-      "name": "Seahawks D/ST",
-      "playerId": -16026,
-      "teamId": 15,
-      "points": 17.0,
-      "lineupSlot": "D/ST",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16026.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png"
     },
     {
       "position": "QB",
-      "name": "Josh Allen",
-      "playerId": 3918298,
-      "teamId": 15,
-      "points": 35.14,
+      "name": "Caleb Williams",
+      "playerId": 4431611,
+      "teamId": 4,
+      "points": 32.54,
       "lineupSlot": "QB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png"
+    },
+    {
+      "position": "K",
+      "name": "Jason Myers",
+      "playerId": 2473037,
+      "teamId": 13,
+      "points": 15.0,
+      "lineupSlot": "K",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2473037.png"
+    },
+    {
+      "position": "D/ST",
+      "name": "Jaguars D/ST",
+      "playerId": -16030,
+      "teamId": 4,
+      "points": 13.0,
+      "lineupSlot": "D/ST",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16030.png"
     }
   ],
   "note": "Only ESPN starting lineup slots are eligible; FLEX players compete in their natural position."
