@@ -10,18 +10,18 @@
   {
     "week": 15,
     "slot": "RB",
-    "player": "Christian McCaffrey",
-    "points": 28.2,
-    "teamId": 14,
-    "playerId": 3117251
+    "player": "Jahmyr Gibbs",
+    "points": 30.2,
+    "teamId": 4,
+    "playerId": 4429795
   },
   {
     "week": 15,
     "slot": "RB",
-    "player": "Chuba Hubbard",
-    "points": 26.0,
-    "teamId": 7,
-    "playerId": 4241416
+    "player": "Christian McCaffrey",
+    "points": 28.2,
+    "teamId": 14,
+    "playerId": 3117251
   },
   {
     "week": 15,
@@ -50,18 +50,18 @@
   {
     "week": 15,
     "slot": "FLEX",
-    "player": "Blake Corum",
-    "points": 23.4,
-    "teamId": 11,
-    "playerId": 4429096
+    "player": "Chuba Hubbard",
+    "points": 26.0,
+    "teamId": 7,
+    "playerId": 4241416
   },
   {
     "week": 15,
     "slot": "FLEX",
-    "player": "Ashton Jeanty",
-    "points": 22.5,
+    "player": "Jordan Addison",
+    "points": 23.6,
     "teamId": 6,
-    "playerId": 4890973
+    "playerId": 4429205
   },
   {
     "week": 15,
