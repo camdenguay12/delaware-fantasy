@@ -1,6 +1,6 @@
 {
-  "week": 15,
-  "updatedAt": "2026-12-22T01:48:06.409459+00:00",
+  "week": 16,
+  "updatedAt": "2026-12-22T08:32:21.555491+00:00",
   "teams": [
     {
       "id": 1,
@@ -50,7 +50,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1750.54,
-      "previousStanding": 7
+      "previousStanding": 6
     },
     {
       "id": 7,
@@ -110,7 +110,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1737.32,
-      "previousStanding": 6
+      "previousStanding": 7
     },
     {
       "id": 15,
@@ -125,48 +125,48 @@
   ],
   "matchups": [
     {
-      "homeId": 10,
+      "homeId": 4,
       "awayId": 1,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 113.78,
-      "awayProjected": 154.9,
-      "status": "current"
-    },
-    {
-      "homeId": 5,
-      "awayId": 6,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 133.71,
-      "awayProjected": 138.5,
+      "homeProjected": 150.63,
+      "awayProjected": 131.13,
       "status": "current"
     },
     {
       "homeId": 11,
-      "awayId": 14,
+      "awayId": 6,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 129.48,
-      "awayProjected": 119.28,
+      "homeProjected": 136.83,
+      "awayProjected": 131.78,
+      "status": "current"
+    },
+    {
+      "homeId": 5,
+      "awayId": 10,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 109.08,
+      "awayProjected": 127.87,
       "status": "current"
     },
     {
       "homeId": 15,
-      "awayId": 12,
+      "awayId": 13,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 117.95,
-      "awayProjected": 103.05,
+      "homeProjected": 127.47,
+      "awayProjected": 114.09,
       "status": "current"
     },
     {
-      "homeId": 13,
-      "awayId": 2,
+      "homeId": 12,
+      "awayId": 7,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 118.48,
-      "awayProjected": 110.3,
+      "homeProjected": 120.88,
+      "awayProjected": 93.39,
       "status": "current"
     }
   ],
@@ -1015,50 +1015,100 @@
       "week": 15,
       "homeId": 10,
       "awayId": 1,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 113.78,
-      "awayProjected": 154.9,
-      "status": "current"
+      "homeScore": 113.78,
+      "awayScore": 154.4,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 15,
       "homeId": 5,
       "awayId": 6,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 133.71,
-      "awayProjected": 138.5,
-      "status": "current"
+      "homeScore": 126.74,
+      "awayScore": 138.5,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 15,
       "homeId": 11,
       "awayId": 14,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 129.48,
-      "awayProjected": 119.28,
-      "status": "current"
+      "homeScore": 129.48,
+      "awayScore": 119.28,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 15,
       "homeId": 15,
       "awayId": 12,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 117.95,
-      "awayProjected": 103.05,
-      "status": "current"
+      "homeScore": 122.54,
+      "awayScore": 101.38,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 15,
       "homeId": 13,
       "awayId": 2,
+      "homeScore": 118.48,
+      "awayScore": 110.3,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
+    },
+    {
+      "week": 16,
+      "homeId": 4,
+      "awayId": 1,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 118.48,
-      "awayProjected": 110.3,
+      "homeProjected": 150.63,
+      "awayProjected": 131.13,
+      "status": "current"
+    },
+    {
+      "week": 16,
+      "homeId": 11,
+      "awayId": 6,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 136.83,
+      "awayProjected": 131.78,
+      "status": "current"
+    },
+    {
+      "week": 16,
+      "homeId": 5,
+      "awayId": 10,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 109.08,
+      "awayProjected": 127.87,
+      "status": "current"
+    },
+    {
+      "week": 16,
+      "homeId": 15,
+      "awayId": 13,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 127.47,
+      "awayProjected": 114.09,
+      "status": "current"
+    },
+    {
+      "week": 16,
+      "homeId": 12,
+      "awayId": 7,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 120.88,
+      "awayProjected": 93.39,
       "status": "current"
     }
   ],
@@ -2239,13 +2289,13 @@
       "id": 4431268,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431268.png"
     },
-    "Kaytron Allen": {
-      "id": 4685246,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685246.png"
-    },
     "Emari Demercado": {
       "id": 4362478,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362478.png"
+    },
+    "Kaytron Allen": {
+      "id": 4685246,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685246.png"
     },
     "Gunnar Helm": {
       "id": 4686728,
@@ -2599,10 +2649,6 @@
       "id": 4249417,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249417.png"
     },
-    "Troy Franklin": {
-      "id": 4431280,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431280.png"
-    },
     "Trevor Etienne": {
       "id": 4685350,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685350.png"
@@ -2610,6 +2656,10 @@
     "Tyson Bagent": {
       "id": 4434153,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4434153.png"
+    },
+    "Troy Franklin": {
+      "id": 4431280,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431280.png"
     },
     "Justin Fields": {
       "id": 4362887,
@@ -2755,6 +2805,10 @@
       "id": 16731,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16731.png"
     },
+    "Younghoe Koo": {
+      "id": 3049899,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3049899.png"
+    },
     "Tyler Badie": {
       "id": 4362748,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362748.png"
@@ -2770,10 +2824,6 @@
     "Drew Allar": {
       "id": 4714771,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714771.png"
-    },
-    "Younghoe Koo": {
-      "id": 3049899,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3049899.png"
     },
     "Jacob Cowing": {
       "id": 4575665,
@@ -3807,6 +3857,10 @@
       "id": 4361418,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361418.png"
     },
+    "Cam Miller": {
+      "id": 4693331,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4693331.png"
+    },
     "Jake Briningstool": {
       "id": 4431196,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431196.png"
@@ -4375,6 +4429,10 @@
       "id": 4877034,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4877034.png"
     },
+    "Tyrion Davis-Price": {
+      "id": 4426475,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426475.png"
+    },
     "Cornelius Johnson": {
       "id": 4426479,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426479.png"
@@ -4670,10 +4728,6 @@
     "Elijah Dotson": {
       "id": 4248909,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248909.png"
-    },
-    "Cam Miller": {
-      "id": 4693331,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4693331.png"
     },
     "Mohamed Ibrahim": {
       "id": 4240750,
@@ -5038,10 +5092,6 @@
     "Shawn Bowman": {
       "id": 4366910,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4366910.png"
-    },
-    "Tyrion Davis-Price": {
-      "id": 4426475,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426475.png"
     },
     "John FitzPatrick": {
       "id": 4379401,
