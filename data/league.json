@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "updatedAt": "2026-12-21T19:29:59.050532+00:00",
+  "updatedAt": "2026-12-22T01:48:06.409459+00:00",
   "teams": [
     {
       "id": 1,
@@ -130,7 +130,7 @@
       "homeScore": 0.0,
       "awayScore": 0.0,
       "homeProjected": 113.78,
-      "awayProjected": 152.18,
+      "awayProjected": 154.9,
       "status": "current"
     },
     {
@@ -138,7 +138,7 @@
       "awayId": 6,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 135.93,
+      "homeProjected": 133.71,
       "awayProjected": 138.5,
       "status": "current"
     },
@@ -156,8 +156,8 @@
       "awayId": 12,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 119.71,
-      "awayProjected": 101.76,
+      "homeProjected": 117.95,
+      "awayProjected": 103.05,
       "status": "current"
     },
     {
@@ -1018,7 +1018,7 @@
       "homeScore": 0.0,
       "awayScore": 0.0,
       "homeProjected": 113.78,
-      "awayProjected": 152.18,
+      "awayProjected": 154.9,
       "status": "current"
     },
     {
@@ -1027,7 +1027,7 @@
       "awayId": 6,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 135.93,
+      "homeProjected": 133.71,
       "awayProjected": 138.5,
       "status": "current"
     },
@@ -1047,8 +1047,8 @@
       "awayId": 12,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 119.71,
-      "awayProjected": 101.76,
+      "homeProjected": 117.95,
+      "awayProjected": 103.05,
       "status": "current"
     },
     {
@@ -2583,6 +2583,10 @@
       "id": 4596602,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596602.png"
     },
+    "Noah Gray": {
+      "id": 4240472,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240472.png"
+    },
     "Zach Ertz": {
       "id": 15835,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15835.png"
@@ -2594,10 +2598,6 @@
     "Jalen Tolbert": {
       "id": 4249417,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249417.png"
-    },
-    "Noah Gray": {
-      "id": 4240472,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240472.png"
     },
     "Troy Franklin": {
       "id": 4431280,
@@ -2755,10 +2755,6 @@
       "id": 16731,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16731.png"
     },
-    "Younghoe Koo": {
-      "id": 3049899,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3049899.png"
-    },
     "Tyler Badie": {
       "id": 4362748,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362748.png"
@@ -2774,6 +2770,10 @@
     "Drew Allar": {
       "id": 4714771,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714771.png"
+    },
+    "Younghoe Koo": {
+      "id": 3049899,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3049899.png"
     },
     "Jacob Cowing": {
       "id": 4575665,
@@ -3807,10 +3807,6 @@
       "id": 4361418,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361418.png"
     },
-    "Cam Miller": {
-      "id": 4693331,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4693331.png"
-    },
     "Jake Briningstool": {
       "id": 4431196,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431196.png"
@@ -4675,9 +4671,9 @@
       "id": 4248909,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4248909.png"
     },
-    "Rodney Williams": {
-      "id": 4250969,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250969.png"
+    "Cam Miller": {
+      "id": 4693331,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4693331.png"
     },
     "Mohamed Ibrahim": {
       "id": 4240750,
@@ -5186,6 +5182,10 @@
     "Geoff Swaim": {
       "id": 3046704,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046704.png"
+    },
+    "Rodney Williams": {
+      "id": 4250969,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250969.png"
     },
     "Jaden Bradley": {
       "id": 4683111,
