@@ -4647,6 +4647,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242540.png",
     "id": 4242540
   },
+  "isaiahjohnson": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126182.png",
+    "id": "3126182"
+  },
   "isaiahland": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4574551.png",
     "id": "4574551"
@@ -5738,6 +5742,10 @@
   "jaysonjones": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431184.png",
     "id": "4431184"
+  },
+  "jaytufele": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259647.png",
+    "id": "4259647"
   },
   "jayviarsuggs": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5213029.png",
@@ -9171,6 +9179,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875848.png",
     "id": "4875848"
   },
+  "parkerpeterson": {
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/5091835.png",
+    "id": "5091835"
+  },
   "parkerromo": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4051167.png",
     "id": 4051167
@@ -11786,6 +11798,10 @@
   "zionjohnson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4247347.png",
     "id": "4247347"
+  },
+  "zionlogue": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427826.png",
+    "id": "4427826"
   },
   "zionwashington": {
     "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4709014.png",
