@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updatedAt": "2026-12-23T01:40:05.345602+00:00",
+  "updatedAt": "2026-12-23T07:52:07.829695+00:00",
   "teams": [
     {
       "id": 1,
@@ -1949,13 +1949,13 @@
       "id": 4685415,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png"
     },
-    "Sione Vaki": {
-      "id": 4912274,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912274.png"
-    },
     "Matt Gay": {
       "id": 4249087,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249087.png"
+    },
+    "Sione Vaki": {
+      "id": 4912274,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912274.png"
     },
     "Josh Cameron": {
       "id": 4879194,
@@ -2037,10 +2037,6 @@
       "id": 4869461,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869461.png"
     },
-    "Brandon Aiyuk": {
-      "id": 4360438,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png"
-    },
     "Mike Washington Jr.": {
       "id": 4686658,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686658.png"
@@ -2048,6 +2044,10 @@
     "Kenyon Sadiq": {
       "id": 5083315,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5083315.png"
+    },
+    "Brandon Aiyuk": {
+      "id": 4360438,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360438.png"
     },
     "Justin Tucker": {
       "id": 15683,
@@ -2073,13 +2073,13 @@
       "id": 4258620,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258620.png"
     },
-    "Keon Coleman": {
-      "id": 4635008,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4635008.png"
-    },
     "Elic Ayomanor": {
       "id": 4883647,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883647.png"
+    },
+    "Keon Coleman": {
+      "id": 4635008,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4635008.png"
     },
     "Josh Williams": {
       "id": 4568024,
@@ -2929,10 +2929,6 @@
       "id": 4431588,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431588.png"
     },
-    "Max Klare": {
-      "id": 4833029,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4833029.png"
-    },
     "Jack Endries": {
       "id": 5085189,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5085189.png"
@@ -2976,6 +2972,10 @@
     "Elijah Higgins": {
       "id": 4426844,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426844.png"
+    },
+    "Max Klare": {
+      "id": 4833029,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4833029.png"
     },
     "Josh Cuevas": {
       "id": 4876132,
@@ -3024,10 +3024,6 @@
     "Patrick Ricard": {
       "id": 2975417,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2975417.png"
-    },
-    "Xavier Smith": {
-      "id": 4386544,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4386544.png"
     },
     "Charlie Kolar": {
       "id": 4241263,
@@ -3088,6 +3084,10 @@
     "Malik Benson": {
       "id": 5150247,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150247.png"
+    },
+    "Xavier Smith": {
+      "id": 4386544,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4386544.png"
     },
     "Stephen Carlson": {
       "id": 3948283,
