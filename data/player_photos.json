@@ -1639,6 +1639,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685590.png",
     "id": "4685590"
   },
+  "camgill": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034496.png",
+    "id": "4034496"
+  },
   "camgrandy": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4700712.png",
     "id": 4700712
@@ -4648,8 +4652,8 @@
     "id": 4242540
   },
   "isaiahjohnson": {
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3126182.png",
-    "id": "3126182"
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367699.png",
+    "id": "4367699"
   },
   "isaiahland": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4574551.png",
@@ -7991,6 +7995,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png",
     "id": 4595348
   },
+  "malikspencer": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4782664.png",
+    "id": "4782664"
+  },
   "malikturner": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3115928.png",
     "id": 3115928
@@ -9086,6 +9094,10 @@
   "olamidezaccheaus": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917914.png",
     "id": 3917914
+  },
+  "olisaemekaudoh": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3120502.png",
+    "id": "3120502"
   },
   "olliegordonii": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4711533.png",
