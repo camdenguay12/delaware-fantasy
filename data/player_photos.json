@@ -395,6 +395,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242519.png",
     "id": 4242519
   },
+  "andersoncastle": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4612558.png",
+    "id": "4612558"
+  },
   "andrebaccellia": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3886809.png",
     "id": 3886809
@@ -9674,6 +9678,10 @@
   "rjharvey": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568490.png",
     "id": 4568490
+  },
+  "rjmaryland": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702913.png",
+    "id": "4702913"
   },
   "rjmickens": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429018.png",
