@@ -1,59 +1,59 @@
 {
-  "week": 15,
+  "week": 16,
   "leaders": [
     {
       "position": "RB",
-      "name": "Jahmyr Gibbs",
-      "playerId": 4429795,
-      "teamId": 4,
-      "points": 30.2,
+      "name": "Ashton Jeanty",
+      "playerId": 4890973,
+      "teamId": 6,
+      "points": 25.7,
       "lineupSlot": "RB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png"
-    },
-    {
-      "position": "WR",
-      "name": "Tetairoa McMillan",
-      "playerId": 4685472,
-      "teamId": 13,
-      "points": 34.1,
-      "lineupSlot": "WR",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685472.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4890973.png"
     },
     {
       "position": "TE",
-      "name": "Brock Bowers",
-      "playerId": 4432665,
-      "teamId": 4,
-      "points": 20.0,
+      "name": "Tyler Warren",
+      "playerId": 4431459,
+      "teamId": 14,
+      "points": 21.3,
       "lineupSlot": "TE",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432665.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431459.png"
+    },
+    {
+      "position": "WR",
+      "name": "Jaxon Smith-Njigba",
+      "playerId": 4430878,
+      "teamId": 10,
+      "points": 27.2,
+      "lineupSlot": "WR",
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png"
     },
     {
       "position": "QB",
-      "name": "Caleb Williams",
-      "playerId": 4431611,
-      "teamId": 4,
-      "points": 32.54,
+      "name": "Josh Allen",
+      "playerId": 3918298,
+      "teamId": 15,
+      "points": 26.14,
       "lineupSlot": "QB",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
     },
     {
       "position": "K",
-      "name": "Jason Myers",
-      "playerId": 2473037,
-      "teamId": 13,
-      "points": 15.0,
+      "name": "Cam Little",
+      "playerId": 4686361,
+      "teamId": 1,
+      "points": 18.0,
       "lineupSlot": "K",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2473037.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686361.png"
     },
     {
       "position": "D/ST",
-      "name": "Jaguars D/ST",
-      "playerId": -16030,
-      "teamId": 4,
-      "points": 13.0,
+      "name": "Browns D/ST",
+      "playerId": -16005,
+      "teamId": 13,
+      "points": 17.0,
       "lineupSlot": "D/ST",
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16030.png"
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/-16005.png"
     }
   ],
   "note": "Only ESPN starting lineup slots are eligible; FLEX players compete in their natural position."

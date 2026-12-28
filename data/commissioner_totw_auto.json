@@ -1,82 +1,82 @@
 [
   {
-    "week": 15,
+    "week": 16,
     "slot": "QB",
-    "player": "Caleb Williams",
-    "points": 32.54,
-    "teamId": 4,
-    "playerId": 4431611
+    "player": "Josh Allen",
+    "points": 26.14,
+    "teamId": 15,
+    "playerId": 3918298
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "RB",
-    "player": "Jahmyr Gibbs",
-    "points": 30.2,
-    "teamId": 4,
-    "playerId": 4429795
+    "player": "Ashton Jeanty",
+    "points": 25.7,
+    "teamId": 6,
+    "playerId": 4890973
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "RB",
-    "player": "Christian McCaffrey",
-    "points": 28.2,
-    "teamId": 14,
-    "playerId": 3117251
+    "player": "D'Andre Swift",
+    "points": 22.0,
+    "teamId": 10,
+    "playerId": 4259545
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "WR",
-    "player": "Tetairoa McMillan",
-    "points": 34.1,
-    "teamId": 13,
-    "playerId": 4685472
+    "player": "Jaxon Smith-Njigba",
+    "points": 27.2,
+    "teamId": 10,
+    "playerId": 4430878
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "WR",
-    "player": "Ja'Marr Chase",
+    "player": "Pat Bryant",
     "points": 27.1,
-    "teamId": 5,
-    "playerId": 4362628
+    "teamId": 12,
+    "playerId": 4600981
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "TE",
-    "player": "Brock Bowers",
-    "points": 20.0,
-    "teamId": 4,
-    "playerId": 4432665
+    "player": "Tyler Warren",
+    "points": 21.3,
+    "teamId": 14,
+    "playerId": 4431459
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "FLEX",
-    "player": "Chuba Hubbard",
-    "points": 26.0,
-    "teamId": 7,
-    "playerId": 4241416
-  },
-  {
-    "week": 15,
-    "slot": "FLEX",
-    "player": "Kenneth Walker III",
-    "points": 24.8,
+    "player": "Garrett Wilson",
+    "points": 25.6,
     "teamId": 1,
-    "playerId": 4567048
+    "playerId": 4569618
   },
   {
-    "week": 15,
+    "week": 16,
+    "slot": "FLEX",
+    "player": "Khalil Shakir",
+    "points": 23.3,
+    "teamId": 11,
+    "playerId": 4373678
+  },
+  {
+    "week": 16,
     "slot": "D/ST",
-    "player": "Jaguars D/ST",
-    "points": 13.0,
-    "teamId": 4,
-    "playerId": -16030
+    "player": "Browns D/ST",
+    "points": 17.0,
+    "teamId": 13,
+    "playerId": -16005
   },
   {
-    "week": 15,
+    "week": 16,
     "slot": "K",
-    "player": "Jason Myers",
-    "points": 15.0,
-    "teamId": 13,
-    "playerId": 2473037
+    "player": "Cam Little",
+    "points": 18.0,
+    "teamId": 1,
+    "playerId": 4686361
   }
 ]
