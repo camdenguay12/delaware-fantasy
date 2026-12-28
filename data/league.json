@@ -1,6 +1,6 @@
 {
   "week": 16,
-  "updatedAt": "2026-12-28T14:17:35.257553+00:00",
+  "updatedAt": "2026-12-28T23:54:46.685882+00:00",
   "teams": [
     {
       "id": 1,
@@ -2493,6 +2493,10 @@
       "id": 4433971,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4433971.png"
     },
+    "Ben Sauls": {
+      "id": 4566158,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566158.png"
+    },
     "Andy Dalton": {
       "id": 14012,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png"
@@ -2512,10 +2516,6 @@
     "Nate Boerkircher": {
       "id": 4686248,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686248.png"
-    },
-    "Ben Sauls": {
-      "id": 4566158,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4566158.png"
     },
     "Anthony Gould": {
       "id": 4429684,
@@ -2901,6 +2901,10 @@
       "id": 4696882,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696882.png"
     },
+    "Brock Wright": {
+      "id": 4242392,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242392.png"
+    },
     "Josh Johnson": {
       "id": 4390717,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4390717.png"
@@ -2912,10 +2916,6 @@
     "Nikko Remigio": {
       "id": 4372716,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372716.png"
-    },
-    "Brock Wright": {
-      "id": 4242392,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242392.png"
     },
     "Elijah Sarratt": {
       "id": 5088338,
@@ -3481,6 +3481,10 @@
       "id": 4260394,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4260394.png"
     },
+    "Greg Zuerlein": {
+      "id": 14993,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14993.png"
+    },
     "Cade Stover": {
       "id": 4426496,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426496.png"
@@ -3560,10 +3564,6 @@
     "Brennan Presley": {
       "id": 4431342,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431342.png"
-    },
-    "Cordarrelle Patterson": {
-      "id": 15807,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15807.png"
     },
     "Lewis Bond": {
       "id": 4683159,
@@ -3757,10 +3757,6 @@
       "id": 4239944,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239944.png"
     },
-    "Greg Zuerlein": {
-      "id": 14993,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/14993.png"
-    },
     "Thomas Fidone II": {
       "id": 4590292,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4590292.png"
@@ -3908,6 +3904,10 @@
     "Raheem Blackshear": {
       "id": 4259308,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259308.png"
+    },
+    "Cordarrelle Patterson": {
+      "id": 15807,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15807.png"
     },
     "Zach Horton": {
       "id": 4877824,
