@@ -1,6 +1,6 @@
 {
-  "week": 16,
-  "updatedAt": "2026-12-29T06:09:03.674534+00:00",
+  "week": 17,
+  "updatedAt": "2026-12-29T15:00:34.423160+00:00",
   "teams": [
     {
       "id": 1,
@@ -10,7 +10,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1807.8,
-      "previousStanding": 5
+      "previousStanding": 4
     },
     {
       "id": 2,
@@ -30,7 +30,7 @@
       "losses": 3,
       "ties": 0,
       "pointsFor": 2061.04,
-      "previousStanding": 1
+      "previousStanding": 2
     },
     {
       "id": 5,
@@ -50,7 +50,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1750.54,
-      "previousStanding": 6
+      "previousStanding": 5
     },
     {
       "id": 7,
@@ -70,7 +70,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1844.72,
-      "previousStanding": 4
+      "previousStanding": 7
     },
     {
       "id": 11,
@@ -80,7 +80,7 @@
       "losses": 4,
       "ties": 0,
       "pointsFor": 1935.08,
-      "previousStanding": 2
+      "previousStanding": 1
     },
     {
       "id": 12,
@@ -110,7 +110,7 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1737.32,
-      "previousStanding": 7
+      "previousStanding": 8
     },
     {
       "id": 15,
@@ -120,53 +120,53 @@
       "losses": 7,
       "ties": 0,
       "pointsFor": 1723.96,
-      "previousStanding": 8
+      "previousStanding": 6
     }
   ],
   "matchups": [
     {
-      "homeId": 4,
+      "homeId": 11,
       "awayId": 1,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 111.66,
-      "awayProjected": 139.38,
+      "homeProjected": 136.98,
+      "awayProjected": 126.33,
       "status": "current"
     },
     {
-      "homeId": 11,
+      "homeId": 4,
       "awayId": 6,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 115.28,
-      "awayProjected": 112.4,
+      "homeProjected": 140.84,
+      "awayProjected": 126.72,
       "status": "current"
     },
     {
-      "homeId": 5,
-      "awayId": 10,
+      "homeId": 10,
+      "awayId": 14,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 127.58,
-      "awayProjected": 146.32,
+      "homeProjected": 137.18,
+      "awayProjected": 126.74,
+      "status": "current"
+    },
+    {
+      "homeId": 13,
+      "awayId": 7,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 115.06,
+      "awayProjected": 97.15,
       "status": "current"
     },
     {
       "homeId": 15,
-      "awayId": 13,
+      "awayId": 2,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 103.54,
-      "awayProjected": 115.52,
-      "status": "current"
-    },
-    {
-      "homeId": 12,
-      "awayId": 7,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 99.6,
-      "awayProjected": 116.1,
+      "homeProjected": 127.94,
+      "awayProjected": 101.42,
       "status": "current"
     }
   ],
@@ -1065,50 +1065,100 @@
       "week": 16,
       "homeId": 4,
       "awayId": 1,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 111.66,
-      "awayProjected": 139.38,
-      "status": "current"
+      "homeScore": 111.66,
+      "awayScore": 139.38,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 16,
       "homeId": 11,
       "awayId": 6,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 115.28,
-      "awayProjected": 112.4,
-      "status": "current"
+      "homeScore": 115.28,
+      "awayScore": 112.4,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 16,
       "homeId": 5,
       "awayId": 10,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 127.58,
-      "awayProjected": 146.32,
-      "status": "current"
+      "homeScore": 127.58,
+      "awayScore": 146.32,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 16,
       "homeId": 15,
       "awayId": 13,
-      "homeScore": 0.0,
-      "awayScore": 0.0,
-      "homeProjected": 103.54,
-      "awayProjected": 115.52,
-      "status": "current"
+      "homeScore": 103.54,
+      "awayScore": 115.52,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
     },
     {
       "week": 16,
       "homeId": 12,
       "awayId": 7,
+      "homeScore": 99.6,
+      "awayScore": 116.1,
+      "homeProjected": null,
+      "awayProjected": null,
+      "status": "completed"
+    },
+    {
+      "week": 17,
+      "homeId": 11,
+      "awayId": 1,
       "homeScore": 0.0,
       "awayScore": 0.0,
-      "homeProjected": 99.6,
-      "awayProjected": 116.1,
+      "homeProjected": 136.98,
+      "awayProjected": 126.33,
+      "status": "current"
+    },
+    {
+      "week": 17,
+      "homeId": 4,
+      "awayId": 6,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 140.84,
+      "awayProjected": 126.72,
+      "status": "current"
+    },
+    {
+      "week": 17,
+      "homeId": 10,
+      "awayId": 14,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 137.18,
+      "awayProjected": 126.74,
+      "status": "current"
+    },
+    {
+      "week": 17,
+      "homeId": 13,
+      "awayId": 7,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 115.06,
+      "awayProjected": 97.15,
+      "status": "current"
+    },
+    {
+      "week": 17,
+      "homeId": 15,
+      "awayId": 2,
+      "homeScore": 0.0,
+      "awayScore": 0.0,
+      "homeProjected": 127.94,
+      "awayProjected": 101.42,
       "status": "current"
     }
   ],
@@ -1945,13 +1995,13 @@
       "id": 4685261,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685261.png"
     },
-    "Tank Bigsby": {
-      "id": 4429013,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png"
-    },
     "Jalen Hurts": {
       "id": 4040715,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040715.png"
+    },
+    "Tank Bigsby": {
+      "id": 4429013,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429013.png"
     },
     "Joe Milton III": {
       "id": 4360698,
@@ -2177,10 +2227,6 @@
       "id": 2973405,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2973405.png"
     },
-    "Joe Mixon": {
-      "id": 3116385,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116385.png"
-    },
     "Ryan Fitzgerald": {
       "id": 4568263,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568263.png"
@@ -2188,6 +2234,10 @@
     "Jake Elliott": {
       "id": 3050478,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3050478.png"
+    },
+    "Joe Mixon": {
+      "id": 3116385,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116385.png"
     },
     "Michael Penix Jr.": {
       "id": 4360423,
@@ -2249,13 +2299,13 @@
       "id": 4429022,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429022.png"
     },
-    "Jordan Watkins": {
-      "id": 4431466,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431466.png"
-    },
     "Sam Roush": {
       "id": 4685504,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png"
+    },
+    "Jordan Watkins": {
+      "id": 4431466,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431466.png"
     },
     "Ty Johnson": {
       "id": 3915411,
@@ -2277,13 +2327,13 @@
       "id": 3924327,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3924327.png"
     },
-    "Mason Rudolph": {
-      "id": 3116407,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png"
-    },
     "Tre' Harris": {
       "id": 4686612,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686612.png"
+    },
+    "Mason Rudolph": {
+      "id": 3116407,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116407.png"
     },
     "Dawson Knox": {
       "id": 3930086,
@@ -2353,13 +2403,13 @@
       "id": 4384852,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4384852.png"
     },
-    "Andy Borregales": {
-      "id": 4569923,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569923.png"
-    },
     "Chris Brooks": {
       "id": 3149687,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3149687.png"
+    },
+    "Andy Borregales": {
+      "id": 4569923,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569923.png"
     },
     "George Holani": {
       "id": 4429835,
@@ -2409,13 +2459,13 @@
       "id": 4869961,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869961.png"
     },
-    "Will Howard": {
-      "id": 4429955,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429955.png"
-    },
     "David Njoku": {
       "id": 3123076,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3123076.png"
+    },
+    "Will Howard": {
+      "id": 4429955,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429955.png"
     },
     "Demarcus Robinson": {
       "id": 3043116,
@@ -2601,14 +2651,6 @@
       "id": 4722893,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4722893.png"
     },
-    "Cole Kmet": {
-      "id": 4258595,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258595.png"
-    },
-    "Julius Chestnut": {
-      "id": 4367567,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367567.png"
-    },
     "Tory Horton": {
       "id": 4597703,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4597703.png"
@@ -2616,6 +2658,14 @@
     "Brevyn Spann-Ford": {
       "id": 4360967,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360967.png"
+    },
+    "Cole Kmet": {
+      "id": 4258595,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4258595.png"
+    },
+    "Julius Chestnut": {
+      "id": 4367567,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367567.png"
     },
     "Tua Tagovailoa": {
       "id": 4241479,
@@ -2777,6 +2827,10 @@
       "id": 4874509,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4874509.png"
     },
+    "Drew Allar": {
+      "id": 4714771,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714771.png"
+    },
     "Tyler Badie": {
       "id": 4362748,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362748.png"
@@ -2808,10 +2862,6 @@
     "Skyy Moore": {
       "id": 4430191,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430191.png"
-    },
-    "Drew Allar": {
-      "id": 4714771,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714771.png"
     },
     "Brandin Cooks": {
       "id": 16731,
@@ -4181,10 +4231,6 @@
       "id": 4712579,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4712579.png"
     },
-    "Owen Wright": {
-      "id": 4249616,
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249616.png"
-    },
     "Nick Muse": {
       "id": 4249624,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249624.png"
@@ -4981,6 +5027,10 @@
       "id": 3917849,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917849.png"
     },
+    "Owen Wright": {
+      "id": 4249616,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249616.png"
+    },
     "Steven Sims": {
       "id": 3917960,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917960.png"
@@ -5264,6 +5314,10 @@
     "Colton Dowell": {
       "id": 4250945,
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250945.png"
+    },
+    "Lucky Jackson": {
+      "id": 3915802,
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915802.png"
     }
   }
 }
