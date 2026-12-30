@@ -1407,6 +1407,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362617.png",
     "id": 4362617
   },
+  "brycephillips": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5084574.png",
+    "id": "5084574"
+  },
   "bryceyoung": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
     "id": 4685720
@@ -2510,6 +2514,10 @@
   "creedhumphrey": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241385.png",
     "id": "4241385"
+  },
+  "curtisjacobs": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429097.png",
+    "id": "4429097"
   },
   "curtisrobinson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4044448.png",
@@ -9803,6 +9811,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688835.png",
     "id": "4688835"
   },
+  "romanparodie": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4565547.png",
+    "id": "4565547"
+  },
   "romanwilson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431492.png",
     "id": 4431492
@@ -10658,6 +10670,10 @@
   "tipreiman": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696700.png",
     "id": 4696700
+  },
+  "titusleo": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4368468.png",
+    "id": "4368468"
   },
   "tjbass": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685120.png",
