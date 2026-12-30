@@ -1963,6 +1963,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052101.png",
     "id": "3052101"
   },
+  "chiefborders": {
+    "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4600388.png",
+    "id": "4600388"
+  },
   "chigokonkwo": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360635.png",
     "id": 4360635
@@ -5971,6 +5975,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4684970.png",
     "id": "4684970"
   },
+  "jjgalbreath": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695800.png",
+    "id": "4695800"
+  },
   "jjjansen": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/11759.png",
     "id": "11759"
@@ -8591,6 +8599,10 @@
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3045138.png",
     "id": 3045138
   },
+  "milesbattle": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372413.png",
+    "id": "4372413"
+  },
   "milesfrazier": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608890.png",
     "id": "4608890"
@@ -10894,6 +10906,10 @@
   "treveyonhenderson": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432710.png",
     "id": 4432710
+  },
+  "trevianthomas": {
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570633.png",
+    "id": "4570633"
   },
   "trevinwallace": {
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683815.png",
