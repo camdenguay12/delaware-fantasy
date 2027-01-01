@@ -12382,5 +12382,45 @@
     "awayId": 2,
     "homeProjected": 128.05,
     "awayProjected": 100.56
+  },
+  {
+    "week": 17,
+    "at": "2027-01-01T00:08:24.291975+00:00",
+    "homeId": 11,
+    "awayId": 1,
+    "homeProjected": 140.46,
+    "awayProjected": 138.09
+  },
+  {
+    "week": 17,
+    "at": "2027-01-01T00:08:24.291975+00:00",
+    "homeId": 4,
+    "awayId": 6,
+    "homeProjected": 141.07,
+    "awayProjected": 132.29
+  },
+  {
+    "week": 17,
+    "at": "2027-01-01T00:08:24.291975+00:00",
+    "homeId": 10,
+    "awayId": 14,
+    "homeProjected": 136.8,
+    "awayProjected": 103.59
+  },
+  {
+    "week": 17,
+    "at": "2027-01-01T00:08:24.291975+00:00",
+    "homeId": 13,
+    "awayId": 7,
+    "homeProjected": 114.51,
+    "awayProjected": 97.53
+  },
+  {
+    "week": 17,
+    "at": "2027-01-01T00:08:24.291975+00:00",
+    "homeId": 15,
+    "awayId": 2,
+    "homeProjected": 128.34,
+    "awayProjected": 100.68
   }
 ]
